@@ -13,24 +13,24 @@ Further, we have international collaborators planning to deploy existing studies
 
 ### Key features of StrangeLand:
 StrangeLand has been developed and tested, and studies have already been published.
-- [x] Easy design and management of study conditions, with many features to control the study flow for the experimenter. 
+- [x] Easy **design and management of study conditions**, with many features to control the study flow for the experimenter. 
   - [x] Including in-experiment Questionnaires 
-- [x] Multi-participant testing - no single bottleneck limits adding more users, virtual robots, or observers.
-- [x] Simple software standards enable flexibility in the hardware requirements, making redeployment easy.
-- [x] Qualitative research approach with the inclusion of ReRun
+- [x] **Multi-participant** testing - no single bottleneck limits adding more users, virtual robots, or observers.
+- [x] Simple software standards enable **flexibility in the hardware requirements**, making redeployment easy.
+- [x] **Qualitative research** approach with the inclusion of ReRun.
 
 ### Points for improvement:
-- [ ] *Monolithic repository* For StrangeLand to grow, development needs to happen in parallel on lab-specific projects. Hence, Additions should live in separate repositories that can be linked to a StrangeLand study. To Support hardware agnosticism and the lab-dependent integration of proprietary code.
-- [ ] *Proprietary packages* Proprietary packages should be made optional so that getting started is more accessible and additions are only necessary and possible later.
-- [ ] *Interface standardization* StrangeLands' flexibility comes from defining the abstract interaction between objects in a scene. This concept should be extended to facilitate the integration of additional elements. 
+- [ ] **Monolithic repository** For StrangeLand to grow, development needs to happen in parallel on lab-specific projects. Hence, Additions should live in separate repositories that can be linked to a StrangeLand study. To Support hardware agnosticism and the lab-dependent integration of proprietary code.
+- [ ] **Proprietary packages** Proprietary packages should be made optional so that getting started is more accessible and additions are only necessary and possible later.
+- [ ] **Interface standardization** StrangeLands' flexibility comes from defining the abstract interaction between objects in a scene. This concept should be extended to facilitate the integration of additional elements. 
    - [ ] Integration of a `StrangeLandTransform` to unify `NetworkTransform` `ReplayTransform` and `LoggingTransfor.m.`
    - [ ] Addition of Sycronized scene Objects through an `Abstract class.`.
    - [ ] Standardization of synchronized events. e.g. NavigationTriggers, QuestionnaireTriggers, TrafficLightTriggers, etc.
-- [ ] *Documentation*: The success of StrangeLand will stay or fall with how easy it is for new users to extend the system. In particular, we need documentation on the following:
+- [ ] **Documentation**: The success of StrangeLand will stay or fall with how easy it is for new users to extend the system. In particular, we need documentation on the following:
    - [ ] The system's `ActionState` and how it governs the flow of an experiment. This is important for anyone who wants to build scenarios with the system.
    - [ ] How to build different `JoinType`(embodiment) and `ClientType`(camera system e.g. headset) objects.
    - [ ] Examples of how to take a single-player object to work in `StrangeLand` & `NetCode for Gameobjects`
-- [ ] *One Hub* All work regarding StrangeLand is currently stored under the CrossCulturalDriving repositories on the `Far-Lab` GitHub page. All code should be unified under this StrangeLand organization to funnel improvements and suggestions. 
+- [ ] **One Hub** All work regarding StrangeLand is currently stored under the CrossCulturalDriving repositories on the `Far-Lab` GitHub page. All code should be unified under this StrangeLand organization to funnel improvements and suggestions. 
 
 ## Strains of development
 The development of the StrangeLand platform is organized into three focused streams:
