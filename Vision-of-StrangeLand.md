@@ -32,9 +32,13 @@ StrangeLand has been developed and tested, and studies have already been publish
    - [ ] Examples of how to take a single-player object to work in `StrangeLand` & `NetCode for Gameobjects`
 - [ ] *One Hub* Currently, all work regarding StrangeLand is stored under the CrossCulturalDriving repositories on the `Far-Lab` GitHub page. All code should be unified under this StrangeLand organization to funnel improvements and suggestions. 
 
+## Strains of development
+The development of the StrangeLand platform is organized into three focused streams:
 
-## Moving Forward
-### Strains of development
+Studies: This stream manages ongoing research projects such as pedestrian studies at Cornell Tech and the upcoming Driver-AV study, despite being in a development freeze.
+Development Additions by Other Labs: Collaborative enhancements are made through contributions from NYU, Technische Hochschule Ingolstadt, CMU, and Georgia Tech. These enhancements include features like dynamic pedestrian simulations and a traffic-based driving simulator, along with innovative projects from Georgia Tech students, such as flying cars and advanced NPC integrations.
+Core Developments and Documentation: This stream is dedicated to infrastructure improvements and comprehensive documentation to facilitate user adoption and platform extension. Efforts include refactoring the codebase into a modular, package-managed system, standardizing interfaces, and centralizing documentation to support a wide range of research functionalities and user customizations.
+These strategic streams are designed to sustain ongoing research activities, enhance feature sets through external collaborations, and ensure the platform's adaptability and ease of use for future expansions.
 
 ```mermaid
 gantt
@@ -59,6 +63,3 @@ Interface Standardization             :2024-06-01, 2M
 Code Refactoring                      :2024-06-15, 3M
 Documentation                         :2024-06-01, 4M
 ```
-
-
-## What are different strains of development
