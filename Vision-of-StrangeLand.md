@@ -1,8 +1,8 @@
 
 ## State of StrangeLand
-StrangeLand started out as a multiplatform simulator in 2018/2019. Initial work and studies published in 2021/2022 showed its feasibility in probing cultural differences in interaction and negotiation of traffic scenarios. This early work was done with **Prof. Avi Parush**(technion) and **Prof. Wendy Ju**(Cornell Tech).
+StrangeLand started as a multiplatform simulator in 2018/2019. Initial work and studies published in 2021/2022 showed its feasibility in probing cultural differences in interaction and negotiation of traffic scenarios. This early work was done with **Prof. Avi Parush**(technion) and **Prof. Wendy Ju**(Cornell Tech).
 
-As the project was developed, it kept on moving towards sharing the simulator as an open research platform. Since the summer of 2023, we have actively engaged in getting external collaborators to use the code and build versions. In its current state (April 2024), the project has collaborators at many different locations.
+As the project developed, it moved towards sharing the simulator as an open research platform. Since the summer of 2023, we have actively gotten external collaborators to use the code and build versions. In its current state (April 2024), the project has collaborators at many locations.
 * **Georgia Tech** Prof. Bruce Walker and various BSc. Students.
 * **NYU** Prof. Linda NG Boyle and Grace Douglas.
 * **Technische Hochschuhle Ingolstadt** Prof. Andreas Riener and Chantall Himmels.
@@ -13,15 +13,15 @@ Further, we have international collaborators planning to deploy existing studies
 
 ### Key features of StrangeLand:
 StrangeLand has been developed and tested, and studies have already been published.
-- [x] Easy Designing and Managing of study conditions, with many features to control the study flow for the experimenter. 
+- [x] Easy design and management of study conditions, with many features to control the study flow for the experimenter. 
   - [x] Including in-experiment Questionnaires 
-- [x] Multi-participant testing - no single bottleneck limits the addition of more users, virtual robots, or observers.
+- [x] Multi-participant testing - no single bottleneck limits adding more users, virtual robots, or observers.
 - [x] Simple software standards enable flexibility in the hardware requirements, making redeployment easy.
 - [x] Qualitative research approach with the inclusion of ReRun
 
 ### Points for improvement:
 - [ ] *Monolithic repository* For StrangeLand to grow, development needs to happen in parallel on lab-specific projects. Hence, Additions should live in separate repositories that can be linked to a StrangeLand study. To Support hardware agnosticism and the lab-dependent integration of proprietary code.
-- [ ] *Proprietary packages* Proprietary packages should be made optional so that getting started is easier and additions are only necessary and possible at a later stage.
+- [ ] *Proprietary packages* Proprietary packages should be made optional so that getting started is more accessible and additions are only necessary and possible at a later stage.
 - [ ] *Interface standardization* StrangeLands' flexibility comes from defining the abstract interaction between objects in a scene. This concept should be extended to facilitate the integration of additional elements. 
    - [ ] Integration of a `StrangeLandTransform` to unify `NetworkTransform` `ReplayTransform` and `LoggingTransform`
    - [ ] Addition of Sycronized scene Objects through an `Abstract class`.
@@ -35,9 +35,9 @@ StrangeLand has been developed and tested, and studies have already been publish
 ## Strains of development
 The development of the StrangeLand platform is organized into three focused streams:
 
-1. **Studies**: This stream manages ongoing research projects such as pedestrian studies at Cornell Tech and the upcoming Driver-AV study, despite being in a development freeze.
+1. **Studies**: This stream manages ongoing research projects, such as pedestrian studies at Cornell Tech and the upcoming Driver-AV study, despite being in a development freeze.
 
-2. **Development Additions by Other Labs**: Collaborative enhancements are made through contributions from NYU, Technische Hochschule Ingolstadt, CMU, and Georgia Tech. These enhancements include features like dynamic pedestrian simulations and a traffic-based driving simulator, along with innovative projects from Georgia Tech students, such as flying cars and advanced NPC integrations.
+2. **Development Additions by Collaborating Labs**: Collaborative enhancements are made through contributions from NYU, Technische Hochschule Ingolstadt, CMU, and Georgia Tech. These enhancements include features like dynamic pedestrian simulations and a traffic-based driving simulator, along with innovative projects from Georgia Tech students, such as flying cars and advanced NPC integrations.
 
 3. **Core Developments and Documentation**: This stream is dedicated to infrastructure improvements and comprehensive documentation to facilitate user adoption and platform extension. Efforts include refactoring the codebase into a modular, package-managed system, standardizing interfaces, and centralizing documentation to support a wide range of research functionalities and user customizations.
 
