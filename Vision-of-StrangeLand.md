@@ -26,17 +26,17 @@ StrangeLand has been developed and tested, and studies have already been publish
    - [ ] Integration of a `StrangeLandTransform` to unify `NetworkTransform` `ReplayTransform` and `LoggingTransform`
    - [ ] Addition of Sycronized scene Objects through an `Abstract class`.
    - [ ] Standardization of synchronized events. e.g. NavigationTriggers, QuestionnaireTriggers, TrafficLightTriggers, etc.
-- [ ] *Documentation*: The success of StrangeLand will stay or fall with how easy it is for new users to extend the system. In particular we need documentation on the following:
+- [ ] *Documentation*: The success of StrangeLand will stay or fall with how easy it is for new users to extend the system. In particular, we need documentation on the following:
    - [ ] The system's `ActionState` and how it governs the flow of an experiment. This is important for anyone who wants to build scenarios with the system.
-   - [ ] Building initial 
- - [ ] transforming to Multiplayer 
-- [ ] examples on writing joinType and Client type objects
-- [ ] Rigidbody's
-* No home for the different contributions 
+   - [ ] How to build different `JoinType`(embodiment) and `ClientType`(camera system e.g. headset) objects.
+   - [ ] Examples of how to take a single-player object to work in `StrangeLand` & `NetCode for Gameobjects`
+   - [ ] 
+- [ ] *One Hub* Currently, all work regarding StrangeLand is stored under the CrossCulturalDriving repositories on the `Far-Lab` GitHub page. All code should be unified under this StrangeLand organization to funnel improvements and suggestions. 
 
 
-## Strains of development
+## Moving Forward
+### Strains of development
 
-# Moving forward
+
 
 ## What are different strains of development
