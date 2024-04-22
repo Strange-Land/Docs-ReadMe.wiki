@@ -30,7 +30,6 @@ StrangeLand has been developed and tested, and studies have already been publish
    - [ ] The system's `ActionState` and how it governs the flow of an experiment. This is important for anyone who wants to build scenarios with the system.
    - [ ] How to build different `JoinType`(embodiment) and `ClientType`(camera system e.g. headset) objects.
    - [ ] Examples of how to take a single-player object to work in `StrangeLand` & `NetCode for Gameobjects`
-   - [ ] 
 - [ ] *One Hub* Currently, all work regarding StrangeLand is stored under the CrossCulturalDriving repositories on the `Far-Lab` GitHub page. All code should be unified under this StrangeLand organization to funnel improvements and suggestions. 
 
 
