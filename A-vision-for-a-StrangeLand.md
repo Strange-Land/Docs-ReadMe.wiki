@@ -1,5 +1,4 @@
-
-## State of StrangeLand
+## State of Union
 StrangeLand started as a multiplatform simulator in 2018/2019. Initial work and studies published in 2021/2022 showed its feasibility in probing cultural differences in interaction and negotiation of traffic scenarios. This early work was done with **Prof. Avi Parush**(Technion) and **Prof. Wendy Ju** (Cornell Tech).
 
 As the project developed, it moved towards sharing the simulator as an open research platform. Since the summer of 2023, we have actively gotten external collaborators to use the code and build versions. In its current state (April 2024), the project has collaborators at many locations.
