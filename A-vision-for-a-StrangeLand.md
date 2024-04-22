@@ -16,7 +16,7 @@ StrangeLand has been developed and tested, and studies have already been publish
 - [x] Easy **design and management of study conditions**, with many features to control the study flow for the experimenter. 
   - [x] Including in-experiment Questionnaires 
 - [x] **Multi-participant** testing - no single bottleneck limits adding more users, virtual robots, or observers.
-- [x] Simple software standards enable **flexibility in the hardware requirements**, making redeployment easy.
+- [x] Simple software standards enable **flexibility in the hardware used**, making redeployment easy.
 - [x] **Qualitative research** approach with the inclusion of ReRun.
 
 ### Points for improvement:
