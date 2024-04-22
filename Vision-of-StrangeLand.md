@@ -17,13 +17,21 @@ StrangeLand has been developed and tested, and studies have already been publish
   - [x] Including in-experiment Questionnaires 
 - [x] Multi-participant testing - no single bottleneck limits the addition of more users, virtual robots, or observers.
 - [x] Simple software standards enable flexibility in the hardware requirements, making redeployment easy.
-- [x] Qualitative research approach with the inclusion fo ReRun
+- [x] Qualitative research approach with the inclusion of ReRun
 
 ### Points for improvement:
 - [ ] *Monolithic repository* For StrangeLand to grow, development needs to happen in parallel on lab-specific projects. Hence, Additions should live in separate repositories that can be linked to a StrangeLand study. To Support hardware agnosticism and the lab-dependent integration of proprietary code.
-- [ ] *Proprietary packages* Proprietary packages should be made optional such that getting started is easier and addition only necessary and possible at a later stage.
-- [ ] Documentation
-- [ ] A unified data logging system ( StrangeLand transform)
+- [ ] *Proprietary packages* Proprietary packages should be made optional so that getting started is easier and additions are only necessary and possible at a later stage.
+- [ ] *Interface standardization* StrangeLands' flexibility comes from defining the abstract interaction between objects in a scene. This concept should be extended to facilitate the integration of additional elements. 
+   - [ ] Integration of a `StrangeLandTransform` to unify `NetworkTransform` `ReplayTransform` and `LoggingTransform`
+   - [ ] Addition of Sycronized scene Objects through an `Abstract class`.
+   - [ ] Standardization of synchronized events. e.g. NavigationTriggers, QuestionnaireTriggers, TrafficLightTriggers, etc.
+- [ ] *Documentation*: The success of StrangeLand will stay or fall with how easy it is for new users to extend the system. In particular we need documentation on the following:
+   - [ ] The system's `ActionState` and how it governs the flow of an experiment. This is important for anyone who wants to build scenarios with the system.
+   - [ ] Building initial 
+ - [ ] transforming to Multiplayer 
+- [ ] examples on writing joinType and Client type objects
+- [ ] Rigidbody's
 * No home for the different contributions 
 
 
