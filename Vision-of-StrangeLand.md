@@ -2,30 +2,32 @@
 ## State of StrangeLand
 StrangeLand started out as a multiplatform simulator in 2018/2019. Initial work and studies published in 2021/2022 showed its feasibility in probing cultural differences in interaction and negotiation of traffic scenarios. This early work was done with **Prof. Avi Parush**(technion) and **Prof. Wendy Ju**(Cornell Tech).
 
-As the project was developed it kept on moving it towards sharing the simulator as an open research platform. Since summer of 2023 we have activly engaged in getting external collaborators to use the code and build versions. At the current state (April 2024) the project has collaborators at many different locations.
-* **Gerogia Tech** Prof. Bruce Walker and various BSc. Students.
-* **NYU** Prof. Linda NG Boyle and Grace Dougles.
+As the project was developed, it kept on moving towards sharing the simulator as an open research platform. Since the summer of 2023, we have actively engaged in getting external collaborators to use the code and build versions. In its current state (April 2024), the project has collaborators at many different locations.
+* **Georgia Tech** Prof. Bruce Walker and various BSc. Students.
+* **NYU** Prof. Linda NG Boyle and Grace Douglas.
 * **Technische Hochschuhle Ingolstadt** Prof. Andreas Riener and Chantall Himmels.
-* **Carnigie Melon Univeristy** *  Prof. Nikolas Martelaro and Howie and Huy Queyen Ngo  at Georgia Tech has supervised various BSc. 
-Further we have international collaboraters planing to deploy exsisting studies:
+* **Carnigie Melon Univeristy** Prof. Nikolas Martelaro and Howie and Huy Queyen Ngo 
+Further, we have international collaborators planning to deploy existing studies:
 * **City University of Hong Kong** Prof. Ray LC with Lydia Yanheng Li
 * **Technion** Prof. Avi Parush
 
-### What works well when developing/using the system  (Not the ``science`` contribution)
-The key fetures that the simulator 
-* scenario design
-* Multi user
-* deployable 
-* 
+### Key features of StrangeLand:
+StrangeLand has been developed and tested, and studies have already been published.
+- [x] Easy Designing and Managing of study conditions, with many features to control the study flow for the experimenter. 
+  - [x] Including in-experiment Questionnaires 
+- [x] Multi-participant testing - no single bottleneck limits the addition of more users, virtual robots, or observers.
+- [x] Simple software standards enable flexibility in the hardware requirements, making redeployment easy.
+- [x] Qualitative research approach with the inclusion fo ReRun
 
-## Points for improvement:
-* redistribution strange
-* limit growth through a unified code base
+### Points for improvement:
+- [ ] *Monolithic repository* For StrangeLand to grow, development needs to happen in parallel on lab-specific projects. Hence, Additions should live in separate repositories that can be linked to a StrangeLand study. To Support hardware agnosticism and the lab-dependent integration of proprietary code.
+- [ ] *Proprietary packages* Proprietary packages should be made optional such that getting started is easier and addition only necessary and possible at a later stage.
+- [ ] Documentation
+- [ ] A unified data logging system ( StrangeLand transform)
 * No home for the different contributions 
 
 
 ## Strains of development
-
 
 # Moving forward
 
