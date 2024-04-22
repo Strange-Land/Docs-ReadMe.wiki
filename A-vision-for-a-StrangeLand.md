@@ -6,6 +6,7 @@ As the project developed, it moved towards sharing the simulator as an open rese
 * **NYU** Prof. Linda NG Boyle and Grace Douglas.
 * **Technische Hochschuhle Ingolstadt** Prof. Andreas Riener and Chantall Himmels.
 * **Carnigie Melon Univeristy** Prof. Nikolas Martelaro and Howie and Huy Queyen Ngo 
+
 Further, we have international collaborators planning to deploy existing studies:
 * **City University of Hong Kong** Prof. Ray LC with Lydia Yanheng Li
 * **Technion** Prof. Avi Parush
