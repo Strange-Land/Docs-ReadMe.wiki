@@ -36,6 +36,29 @@ StrangeLand has been developed and tested, and studies have already been publish
 ## Moving Forward
 ### Strains of development
 
+```mermaid
+gantt
+dateFormat YYYY-MM-DD
+title StrangeLand Development Activities
+tickInterval 12week
+
+section Studies
+Pedestrian Studies       :done, a1, 2024-02-15, 2024-04-30
+Driver-AV                :active, a2, after a1, 2024-07-31
+
+section Developments
+Georgia Tech Student Projects        :2024-01-15, 2024-10-15  
+    Flying cars                      :done, 2024-01-20, 2024-04-30 
+    NPC integration                  :done, 2024-01-20, 2024-04-30 
+    Sound simulation                 :done, 2024-01-20, 2024-04-30 
+NYU Multiple and Dynamic Pedestrians :active, 2024-03-12, 2024-08-30
+CMU Traffic-Based Driving Simulator  :active, 2024-04-01, 2024-08-30
+
+section Core
+Interface Standardization             :2024-06-01, 2M
+Code Refactoring                      :2024-06-15, 3M
+Documentation                         :2024-06-01, 4M
+```
 
 
 ## What are different strains of development
