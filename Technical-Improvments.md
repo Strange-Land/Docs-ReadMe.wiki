@@ -36,4 +36,4 @@ More to be defined.
    * [ ] How to build different `JoinType`(embodiment) and `ClientType`(camera system e.g. headset) objects.
    * [ ] Examples of how to take a single-player object to work in `StrangeLand` & `NetCode for Gameobjects`
    * [ ] One repopsitroy for clients and server.
-* [ ] **One Hub** All work regarding StrangeLand is currently stored under the CrossCulturalDriving repositories on the `Far*Lab` GitHub page. All code should be unified under this StrangeLand organization to funnel improvements and suggestions. 
+* [ ] **One Hub** All work regarding StrangeLand is currently stored under the CrossCulturalDriving repositories on the `Far-Lab` GitHub page. All code should be unified under this StrangeLand organization to funnel improvements and suggestions. 
