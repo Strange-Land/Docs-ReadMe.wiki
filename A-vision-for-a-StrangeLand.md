@@ -29,7 +29,6 @@ StrangeLand has been developed and tested, and studies have already been publish
 * [ ] **Removing Proprietary** Redistribution of StrangeLand's source code is hindered as it depends on a few proprietary packages. If we make their inclusion optional it could lower the floor of adoption.
 * [ ] **Standardization** StrangeLands' flexibility comes from abstractly defining interaction between components. This concept should be extended to facilitate more interaction.
   
-
 ## Strains of development
 
 The development of the StrangeLand platform is organized into three parallel tracks:
