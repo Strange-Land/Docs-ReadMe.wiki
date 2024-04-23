@@ -70,7 +70,7 @@ Georgia Spring 2024                  :g1,2024-01-15, 2024-05-01
     Flying cars                      :done, 2024-01-20, 2024-04-30 
     NPC integration                  :done, 2024-01-20, 2024-04-30 
     Sound simulation                 :done, 2024-01-20, 2024-04-30 
-Georgia Winter 2024                  :2024-08-5, 2024-12-15  
+Georgia Winter 2024                  :2024-08-05, 2024-12-15  
 
 section Core
 Definitions (WorkGroup)              :crit,c2, 2024-05-01,1w
