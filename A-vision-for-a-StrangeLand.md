@@ -1,56 +1,57 @@
 ## State of Union
 
-StrangeLand started as a multiplatform simulator in 2018/2019. Initial work and studies published in 2021/2022 showed its feasibility in probing cultural differences in interaction and negotiation of traffic scenarios. This early work was done with **Prof. Avi Parush**(Technion) and **Prof. Wendy Ju** (Cornell Tech).
+StrangeLand is as a simulator that supports the study of interactions between multiple-particpants and simulated entities. Initial studies, published in 2022, showed its capabilites as a multi-participant driving simulator, probing cultural differences and negotiation behaviors in traffic scenarios. This early work was done with **Prof. Avi Parush** (Technion) and **Prof. Wendy Ju** (Cornell Tech) [IEEE Submission](https://ieeexplore.ieee.org/document/9720119).
 
-As the project developed, it moved towards sharing the simulator as an open research platform. Since the summer of 2023, we have actively gotten external collaborators to use the code and build versions. In its current state (April 2024), the project has collaborators at many locations.
+As the project developed, it turned into an open-source research platform. Since the summer of 2023, external collaborators have actively engaged and extended simulator's capabilities. In its current state (April 2024), the project has collaborators at many locations.
 
-* **Georgia Tech** Prof. Bruce Walker and various BSc. Students.
-* **NYU** Prof. Linda NG Boyle and Grace Douglas.
-* **Technische Hochschuhle Ingolstadt (THI)** Prof. Andreas Riener and Chantall Himmels.
-* **Carnigie Melon Univeristy** Prof. Nikolas Martelaro and Howie, and Huy Queyen Ngo.
+* **Georgia Tech** Prof. Bruce Walker, and various BSc. Students.
+* **NYU** Prof. Linda NG Boyle, and Grace Douglas.
+* **Technische Hochschuhle Ingolstadt (THI)** Prof. Andreas Riener, and Chantall Himmels.
+* **Carnigie Melon Univeristy** Prof. Nikolas Martelaro, Howie, and Huy Queyen Ngo.
 
-Further, we have international collaborators planning to deploy existing studies:
+Further, international collaborators are planning to deploy existing studies:
 
-* **City University of Hong Kong** Prof. Ray LC with Lydia Yanheng Li.
+* **City University of Hong Kong** Prof. Ray LC, and Lydia Yanheng Li.
 * **Technion** Prof. Avi Parush
 
-### Key features of StrangeLand:
-StrangeLand has been developed and tested, and studies have already been published.
+With the adaoption of StrangeLand as a resarch platform, technical preperations need to be made such that the ecosystem can grow. This document discusses how the current deployments can be combined with the infrastructual changes.
 
-* [x] Easy **design and management of study conditions**, with many features to control the study flow for the experimenter.
-  * [x] In-experiment Questionnaires.
-* [x] **Multi-participant** testing - no single bottleneck limits adding more users, virtual robots, or observers.
-* [x] Simple software standards enable **flexibility in the hardware used**, making redeployment easy.
-* [x] **Qualitative research** approach with the inclusion of ReRun.
+## Tracks of development
 
-### Points for improvement
+As it stands the development of the StrangeLand platform is organized into three parallel tracks:
 
-* [ ] **Break the Monolith** For StrangeLand to grow, developmnent needs to be happen in parallel. We need to supportdevelopers to develop and integrate just small simulator components.
-* [ ] **Removing Proprietary** Redistribution of StrangeLand's source code is hindered as it depends on a few proprietary packages. If we make their inclusion optional it could lower the floor of adoption.
-* [ ] **Standardization** StrangeLands' flexibility comes from abstractly defining interaction between components. This concept should be extended to facilitate more interaction.
-  
-## Strains of development
+1. **Studies**: The main focus here, is to use the current code base to deploy studies quickly. Specifically, these are the Pedestrian and Driver-AV studies at **Cornell Tech**. The Multi-Pedestrian study at **NYU** & **THI**, and AV-Handover study at **CMU**.
 
-The development of the StrangeLand platform is organized into three parallel tracks:
+2. **Technical contributions**: Feature additions to StrangeLand are made in projects at **Georgia Tech**. These enhancements are among others flying cars, NPC-Pedestrians and integration of [Swan](http://sonify.psych.gatech.edu/research/swan/index.html) an Audio Navigation Systems.
 
-1. **Studies**: This track are the ongoing research projects. Specifically, the Pedestrian and upcoming Driver-AV studies at Cornell Tech. Additionally **NYU**, **THI**, and **CMU** are develop additions to enable dynamic pedestrian simulation, a AV-handover scenarios. These projects and their starting points are in a development freez.
+3. **Core System**: This track is dedicated to infrastructural improvements and comprehensive documentation to support new developers and guarantee long term stability. Key milestones for this track are migrating to a **modular-packages**, **defining interfaces**, and providing **documentation & examples**.
 
-2. **Technical contributions**: Additions to StrangeLand are made in projects at **Georgia Tech**. These enhancements features flying cars and NPC-Pedestrians and integration of Audio Navigation systems.
+### Need for action
 
-3. **Core Developments and Documentation**: This track is dedicated to infrastructure improvements and comprehensive documentation to facilitate developer adoption to support platform approach. Key milestones are adoption of **modular-package approach**, **defining interfaces**, and **documentation**.
+While the first studies in collaborating labs are underway StrangeLand needs to be prepared for sustainable future contributions. This means that onboarding of new developers needs to become easier, and contributions to the ecosystem have a clear path to be integrated.
 
-### Staging the essentials
-With the study starting from the development branch and the Georgia Tech projects (Spring 2024) finishing up we are now in a position to push forward, and create a new core project that should form as the new basis.
-The core should:
+The migration needs:
 
-* be the *only* required package in any new StrangeLand simulator.
-* define missing *interfaces*
-* not use *Propriatary Components*.
-* have a basic examples for object additions.
-
-For more details please see the [Technical Improvments](./Technical-Improvments.md) document.
+* To modularize the codebase, such that further development can happen in parallel. This means, seperating out the core system from feature specific addons(modules).
+* Extending the exsisting interfaces standards for the future modules.
+* A core system that does not depend on propriatary elements to ease addoption.
+* Documentation and examples that replicate the current systems capabilty using the modularized approach.
 
 
+### Action points
+Since the Georgia Tech projects from Spring 2024 have finished, there is an oppertunity to modify the infrastructe, and modularize the codebase befor new collaborators join the project. 
+
+The steps for this transition are as follows:
+* Define the *core functionallity* and its *interfaces* (architecture). *(WorkGroup)*
+* Define how to handle *Propriatary Components*.
+* Based on the architecture create a core-repository and a few first basic addons(modules).
+* Create an example that shows the usage of those repositories.
+
+With these changes made, the StrangeLand ecosystem will be ready to for new modules to be added, and exsisting features to be ported to new modules.
+
+**This critical migration of the code base would take 2 fulltime Unity developers 3 month. One of them needs to have experience desining modular systems.**
+
+Here is an **Sketch** on how the migration could take place. 
 ```mermaid
 gantt
 dateFormat YYYY-MM-DD
@@ -63,17 +64,24 @@ Pedestrian Studies                   :done, a1, 2024-02-15, 2024-04-30
 Driver-AV                            :active, a2, after a1, 2024-07-31
 NYU Pedestrians                      :active, 2024-03-12, 2024-08-30
 CMU AV                               :active, 2024-04-01, 2024-08-30
+CHI Deadline :milestone,2024-08-30
 
 section Additions
 Georgia Spring 2024                  :g1,2024-01-15, 2024-05-01  
     Flying cars                      :done, 2024-01-20, 2024-04-30 
     NPC integration                  :done, 2024-01-20, 2024-04-30 
-    Sound simulation                 :done, 2024-01-20, 2024-04-30 
-Georgia Winter 2024                  :2024-08-05, 2024-12-15  
+    Sound simulation                 :done, 2024-01-20, 2024-04-30  
 
 section Core
-Definitions (WorkGroup)              :crit,c2, 2024-05-01,1w
-Stageing                             :crit,c1, after g1 and c2, 2024-08-05 
-Code Refactoring                     :after c1, 2M
-Documentation                        :after c1, 4M
+Definitions (WorkGroup)              :crit, c1, 2024-06-1 ,1w
+Propritary content                   :crit, c2, after c1 , 2w 
+Core-repository                      :crit, c3, after c1 , 1M
+Basic addons                         :crit, c4, after c3 , 6w
+Basic example                        :crit, c5, after c1 , 3M
+Testing                              : c6, after c4 , 2M
+Advanced addons                      : c7, after c4 , 2M
+Documentation                        : c7, after c1 , 4M
 ```
+
+
+For technical details: [Technical Improvments](./Technical-Improvments.md)

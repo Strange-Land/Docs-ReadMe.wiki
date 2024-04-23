@@ -19,7 +19,7 @@ In a work group meeting a few key infrastructure decisions need to be made:
 ### Minimal Version
 
 * be the *only* required package in any new StrangeLand simulator.
-* define missing *interfaces*
+* define missing *interfaces*.
 * not use *Propriatary Components*.
 * have a basic examples for object additions.
 
