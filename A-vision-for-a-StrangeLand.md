@@ -62,9 +62,10 @@ axisFormat %Y-%m
 section Studies
 Pedestrian Studies                   :done, a1, 2024-02-15, 2024-04-30
 Driver-AV                            :active, a2, after a1, 2024-07-31
+CHI Deadline                         :milestone,2024-08-30, 2w
 NYU Pedestrians                      :active, 2024-03-12, 2024-08-30
 CMU AV                               :active, 2024-04-01, 2024-08-30
-CHI Deadline :milestone,2024-08-30
+
 
 section Additions
 Georgia Spring 2024                  :g1,2024-01-15, 2024-05-01  
