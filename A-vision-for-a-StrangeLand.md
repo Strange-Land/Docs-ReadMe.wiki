@@ -6,7 +6,7 @@ As the project developed, it moved towards sharing the simulator as an open rese
 
 * **Georgia Tech** Prof. Bruce Walker and various BSc. Students.
 * **NYU** Prof. Linda NG Boyle and Grace Douglas.
-* **Technische Hochschuhle Ingolstadt** Prof. Andreas Riener and Chantall Himmels.
+* **Technische Hochschuhle Ingolstadt (THI)** Prof. Andreas Riener and Chantall Himmels.
 * **Carnigie Melon Univeristy** Prof. Nikolas Martelaro and Howie, and Huy Queyen Ngo.
 
 Further, we have international collaborators planning to deploy existing studies:
