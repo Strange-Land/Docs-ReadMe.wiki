@@ -22,7 +22,7 @@ As it stands, the development of the StrangeLand platform is organized into thre
 
 1. **Studies**: The main focus here is to use the current code base to deploy studies quickly. Specifically, these are the Pedestrian and Driver-AV studies at **Cornell Tech**. The Multi-Pedestrian study at **NYU** & **THI**, and the AV-Handover study at **CMU**.
 
-2. ** Technical contributions **: Feature additions to StrangeLand are made in projects at ** Georgia Tech **. These enhancements include, among others, flying cars, NPC pedestrians, and the integration of [Swan](http://sonify.psych.gatech.edu/research/swan/index.html) and Audio Navigation Systems.
+2. **Technical contributions**: Feature additions to StrangeLand are made in projects at **Georgia Tech**. These enhancements include, among others, flying cars, NPC pedestrians, and the integration of [Swan](http://sonify.psych.gatech.edu/research/swan/index.html) and Audio Navigation Systems.
 
 3. **Core System**: This track is dedicated to infrastructural improvements and comprehensive documentation to support new developers and guarantee long-term stability. Key milestones for this track are migrating to modular packages, defining interfaces, and providing documentation and examples.
 
@@ -62,7 +62,7 @@ axisFormat %Y-%m
 section Studies
 Pedestrian Studies                   :done, a1, 2024-02-15, 2024-04-30
 Driver-AV                            :active, a2, after a1, 2024-07-31
-CHI Deadline                         :milestone,2024-08-30, 2w
+CHI Deadline                         :milestone,2024-08-30, 1d
 NYU Pedestrians                      :active, 2024-03-12, 2024-08-30
 CMU AV                               :active, 2024-04-01, 2024-08-30
 
